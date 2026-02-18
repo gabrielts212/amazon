@@ -1,0 +1,35 @@
+[
+  {
+    "id": "mentos-fruit-14",
+    "title": "Bala Mastigável, Mentos, Fruit - 37,5g | 14 Unidades",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1580913428706-c311e67898b3?auto=format&fit=crop&w=900&q=80",
+    "affiliateUrl": "https://www.amazon.com.br/",
+    "postedText": "há 4 minutos",
+    "price": "R$2,15",
+    "oldPrice": null,
+    "discountBadge": null
+  },
+  {
+    "id": "pack-coca-lata-6",
+    "title": "Pack de Coca-Cola Lata 350ML 6 unidades",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80",
+    "affiliateUrl": "https://www.amazon.com.br/",
+    "postedText": "há 5 minutos",
+    "price": "R$19,99",
+    "oldPrice": "R$22,89",
+    "discountBadge": "-14%"
+  },
+  {
+    "id": "esponja-magica",
+    "title": "Powermaid Esponja Mágica - 1 unid - Poliuretano",
+    "description": "",
+    "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=900&q=80",
+    "affiliateUrl": "https://www.amazon.com.br/",
+    "postedText": "há 2h",
+    "price": "R$1,60",
+    "oldPrice": null,
+    "discountBadge": null
+  }
+]
