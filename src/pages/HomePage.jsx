@@ -84,10 +84,10 @@ export default function HomePage() {
           </a>
         </div>
 
-        <p className="mt-5 text-sm text-neutral-600">
+        {/* <p className="mt-5 text-sm text-neutral-600">
           <span className="font-semibold text-neutral-700">CNPJ:</span>{" "}
           53.050.581/0001-32
-        </p>
+        </p> */}
       </section>
     </main>
   );

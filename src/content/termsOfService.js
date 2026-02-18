@@ -2,67 +2,67 @@ export const termsOfService = {
   title: "Termos de Serviço",
   updatedAt: "12 de dezembro de 2025",
   intro:
-    "Estes Termos de Serviço regulam o uso deste site, que disponibiliza promoções, cupons, recomendações e links de afiliados. Ao acessar ou utilizar este site, você confirma ter lido, compreendido e concordado com estes Termos. Caso não concorde, recomendamos que interrompa o uso imediatamente.",
+    "Estes Termos de Serviço estabelecem as regras de uso deste site, que divulga promoções, cupons, recomendações e links de afiliados. Ao acessar ou utilizar o site, você declara que leu, entendeu e aceita estes Termos. Se não concordar, pedimos que pare de usar o site.",
   sections: [
     {
       heading: "1. Objetivo do Site",
       paragraphs: [
-        "Este site tem como finalidade divulgar ofertas, cupons, promoções e oportunidades de compra disponibilizadas por lojas parceiras e plataformas de comércio eletrônico.",
-        "Determinados links apresentados podem ser links de afiliados, pelos quais o proprietário do site recebe comissão caso uma compra seja realizada.",
+        "O objetivo deste site é reunir e apresentar ofertas, cupons, promoções e oportunidades de compra oferecidas por lojas parceiras e plataformas de e-commerce.",
+        "Alguns links exibidos podem ser links de afiliado, por meio dos quais o responsável pelo site pode receber comissão quando houver compra qualificada.",
       ],
     },
     {
       heading: "2. Afiliados e Relações Comerciais",
       paragraphs: [
-        "Ao clicar e comprar através de links de afiliados, você não paga nada a mais por isso. As comissões recebidas ajudam a manter o funcionamento do site e a produção de conteúdo.",
-        "O site não é responsável pelos produtos, serviços, entregas, garantias ou políticas das lojas parceiras.",
-        "As informações sobre preços, disponibilidade e condições de compra são de responsabilidade das respectivas lojas e podem mudar sem aviso prévio.",
+        "Ao comprar por links de afiliados, o valor para você não aumenta. As comissões, quando existirem, contribuem para manter o site e a criação de conteúdo.",
+        "O site não se responsabiliza por produtos, serviços, entrega, garantia, suporte ou políticas das lojas/parceiros.",
+        "Preços, estoque e condições de compra são definidos pelas lojas e podem ser alterados a qualquer momento, sem aviso.",
       ],
     },
     {
       heading: "3. Isenção de Responsabilidade",
       paragraphs: [
-        "Este site é exclusivamente informativo. Não garantimos que as promoções ou cupons estejam sempre disponíveis; a exatidão ou atualização das ofertas divulgadas; ou a experiência de compra do usuário junto aos anunciantes.",
-        "Qualquer decisão de compra é de responsabilidade do usuário.",
+        "Este site tem caráter informativo. Não garantimos que promoções/cupons estarão disponíveis o tempo todo; que as ofertas divulgadas estarão sempre corretas e atualizadas; ou que a experiência de compra com anunciantes será satisfatória.",
+        "A decisão de compra é sempre do usuário.",
       ],
     },
     {
       heading: "4. Uso Permitido",
       paragraphs: [
-        "Ao utilizar este site, você concorda em não praticar atividades que comprometam sua segurança ou funcionamento; não utilizar o conteúdo para fins ilegais; e não realizar coleta automatizada de dados (scraping) sem autorização.",
+        "Ao usar este site, você concorda em não realizar ações que prejudiquem a segurança ou o funcionamento; não usar o conteúdo para finalidades ilegais; e não fazer coleta automatizada de dados (scraping) sem permissão.",
       ],
     },
     {
       heading: "5. Propriedade Intelectual",
       paragraphs: [
-        "O site pode exibir nomes comerciais, marcas e logotipos de terceiros exclusivamente para fins informativos e de divulgação de ofertas em plataformas externas.",
-        "Todas as marcas e nomes comerciais de terceiros exibidos são propriedade exclusiva de seus respectivos titulares.",
-        "A presença de qualquer marca ou logotipo de terceiros não implica relacionamento comercial, endosso ou afiliação entre o site e o respectivo titular.",
+        "O site pode mostrar nomes, marcas e logotipos de terceiros apenas para fins informativos e para divulgação de ofertas em plataformas externas.",
+        "Marcas e nomes comerciais pertencem aos seus respectivos titulares.",
+        "A exibição de qualquer marca/logotipo de terceiro não significa parceria, endosso ou vínculo comercial com o titular.",
       ],
     },
     {
       heading: "6. Privacidade",
       paragraphs: [
-        "O uso deste site também está sujeito à Política de Privacidade, que explica como dados podem ser coletados e utilizados, incluindo ferramentas de análise, cookies e pixels de afiliados.",
+        "O uso do site também segue a Política de Privacidade, que detalha como dados podem ser coletados e usados, incluindo ferramentas de análise, cookies e pixels de afiliados.",
       ],
     },
     {
       heading: "7. Limitação de Responsabilidade",
       paragraphs: [
-        "Em nenhuma circunstância o site, seus administradores ou parceiros serão responsáveis por danos indiretos, perdas de dados ou prejuízos decorrentes do uso (ou incapacidade de uso) do site; da interação com anunciantes; ou de falhas/indisponibilidade da plataforma.",
+        "Em nenhuma hipótese o site, seus administradores ou parceiros serão responsáveis por danos indiretos, perda de dados ou prejuízos decorrentes do uso (ou da impossibilidade de uso) do site; do relacionamento com anunciantes; ou de falhas e/ou indisponibilidade da plataforma.",
       ],
     },
     {
       heading: "8. Alterações nos Termos",
       paragraphs: [
-        "Estes Termos podem ser atualizados periodicamente. A versão mais recente estará sempre disponível nesta página.",
-        "O uso contínuo do site após alterações implica a aceitação dos novos termos.",
+        "Podemos modificar estes Termos periodicamente. A versão vigente ficará sempre disponível nesta página.",
+        "Se você continuar usando o site após alterações, isso significa que aceita os termos atualizados.",
       ],
     },
     {
       heading: "9. Contato",
       paragraphs: [
-        "Em caso de dúvidas, sugestões ou solicitações, utilize os canais de contato disponibilizados na seção “Contato”.",
+        "Para dúvidas, sugestões ou solicitações, utilize os canais indicados nesta seção.",
         "E-mail: gabrielts2122@gmail.com.",
         "CNPJ: 53.050.581/0001-32.",
       ],
