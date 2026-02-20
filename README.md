@@ -1,6 +1,6 @@
 # amazontestfront
 
-Site em React + Tailwind com produtos estáticos (JSON local).
+Front em React + Tailwind (Vite) com backend .NET em [amazon-backend/amazontest](amazon-backend/amazontest).
 
 ## Rodar
 
@@ -16,11 +16,23 @@ npm install
 npm run dev
 ```
 
+### Backend (.NET)
+
+Por enquanto o front está em **modo estático** (sem chamadas para a API) usando o JSON local em `src/data/products.json`.
+
 ## Build
 
 ```bash
 npm run build
 npm run preview
+```
+
+### Publicar tudo junto (front + API)
+
+O publish do .NET dispara o build do Vite e copia o `dist/` para `wwwroot` automaticamente.
+
+```bash
+dotnet publish ./amazon-backend/amazontest/amazontest.csproj -c Release
 ```
 
 ## Produtos (modo estático)

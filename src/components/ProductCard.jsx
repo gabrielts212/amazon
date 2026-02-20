@@ -3,8 +3,10 @@ import { useState } from "react";
 function AmazonBadge() {
   return (
     <div className="absolute right-4 top-1/2 -translate-y-1/2">
-      <div className="grid h-12 w-12 place-items-center rounded-full bg-white shadow">
-        <span className="text-2xl font-black text-neutral-900">a</span>
+      <div className="grid h-12 w-12 place-items-center rounded-full bg-white shadow dark:bg-neutral-950">
+        <span className="text-2xl font-black text-neutral-900 dark:text-neutral-100">
+          a
+        </span>
       </div>
     </div>
   );
@@ -14,8 +16,8 @@ export default function ProductCard({ product }) {
   const [hideImage, setHideImage] = useState(false);
 
   return (
-    <article className="relative overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-black/5">
-      <div className="relative bg-white p-6">
+    <article className="relative overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-black/5 dark:bg-neutral-900 dark:ring-white/10">
+      <div className="relative bg-white p-6 dark:bg-neutral-900">
         {product.discountBadge ? (
           <div className="absolute right-3 top-3 rounded-md bg-blue-700 px-2 py-1 text-xs font-bold text-white">
             {product.discountBadge}
@@ -41,12 +43,12 @@ export default function ProductCard({ product }) {
 
       <div className="px-6 pb-5">
         <p className="text-sm text-neutral-400">{product.postedText}</p>
-        <h3 className="mt-4 line-clamp-3 min-h-[3.75rem] text-base font-medium text-neutral-700">
+        <h3 className="mt-4 line-clamp-3 min-h-[3.75rem] text-base font-medium text-neutral-700 dark:text-neutral-100">
           {product.title}
         </h3>
 
         {product.description ? (
-          <p className="mt-2 line-clamp-2 text-sm text-neutral-500">
+          <p className="mt-2 line-clamp-2 text-sm text-neutral-500 dark:text-neutral-300">
             {product.description}
           </p>
         ) : null}
@@ -59,7 +61,7 @@ export default function ProductCard({ product }) {
               </div>
             ) : null}
             {product.price ? (
-              <div className="text-2xl font-extrabold text-pink-500">
+              <div className="text-2xl font-extrabold text-pink-500 dark:text-pink-400">
                 {product.price}
               </div>
             ) : null}

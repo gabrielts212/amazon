@@ -1,5 +1,6 @@
+import { useState } from "react";
 import ProductCard from "../components/ProductCard";
-import products from "../data/products.json";
+import fallbackProducts from "../data/products.json";
 
 function TelegramIcon({ className }) {
   return (
@@ -15,10 +16,12 @@ function TelegramIcon({ className }) {
 }
 
 export default function HomePage() {
+  const [products, setProducts] = useState(fallbackProducts);
+
   return (
     <main className="w-full px-6 py-10">
       <section id="promocoes">
-        <h1 className="text-2xl font-extrabold text-neutral-700">
+        <h1 className="text-2xl font-extrabold text-neutral-700 dark:text-neutral-100">
           Promoções do dia
         </h1>
 
@@ -31,18 +34,20 @@ export default function HomePage() {
 
       <section
         id="sobre"
-        className="mt-12 rounded-xl bg-white p-6 shadow-sm ring-1 ring-black/5"
+        className="mt-12 rounded-xl bg-white p-6 shadow-sm ring-1 ring-black/5 dark:bg-neutral-900 dark:ring-white/10"
       >
-        <h2 className="text-xl font-extrabold text-neutral-800">Sobre</h2>
-        <p className="mt-3 text-neutral-700">
+        <h2 className="text-xl font-extrabold text-neutral-800 dark:text-neutral-100">
+          Sobre
+        </h2>
+        <p className="mt-3 text-neutral-700 dark:text-neutral-300">
           Este site é administrado por Gabriel (pessoa responsável pelo conteúdo
           e pelas recomendações).
         </p>
-        <p className="mt-3 text-neutral-700">
+        <p className="mt-3 text-neutral-700 dark:text-neutral-300">
           O objetivo é reunir e divulgar promoções e oportunidades de compra,
           sempre de forma simples e direta.
         </p>
-        <ul className="mt-5 list-disc space-y-2 pl-5 text-sm text-neutral-700">
+        <ul className="mt-5 list-disc space-y-2 pl-5 text-sm text-neutral-700 dark:text-neutral-300">
           <li>
             Eu recomendo produtos e ofertas com base em pesquisa de preço e
             utilidade.
@@ -60,10 +65,12 @@ export default function HomePage() {
 
       <section
         id="contato"
-        className="mt-12 rounded-xl bg-white p-6 shadow-sm ring-1 ring-black/5"
+        className="mt-12 rounded-xl bg-white p-6 shadow-sm ring-1 ring-black/5 dark:bg-neutral-900 dark:ring-white/10"
       >
-        <h2 className="text-xl font-extrabold text-neutral-800">Contato</h2>
-        <p className="mt-3 text-neutral-700">
+        <h2 className="text-xl font-extrabold text-neutral-800 dark:text-neutral-100">
+          Contato
+        </h2>
+        <p className="mt-3 text-neutral-700 dark:text-neutral-300">
           Para dúvidas e solicitações, fale comigo pelo Telegram ou por e-mail.
         </p>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row">
@@ -78,7 +85,7 @@ export default function HomePage() {
           </a>
           <a
             href="mailto:gabrielts2122@gmail.com"
-            className="inline-flex items-center justify-center rounded-md bg-white px-4 py-3 text-sm font-semibold text-blue-700 ring-1 ring-blue-200 hover:bg-blue-50"
+            className="inline-flex items-center justify-center rounded-md bg-white px-4 py-3 text-sm font-semibold text-blue-700 ring-1 ring-blue-200 hover:bg-blue-50 dark:bg-neutral-950 dark:text-blue-300 dark:ring-white/10 dark:hover:bg-neutral-900"
           >
             gabrielts2122@gmail.com
           </a>

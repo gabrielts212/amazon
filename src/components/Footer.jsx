@@ -15,9 +15,9 @@ function TelegramIcon({ className }) {
 
 export default function Footer() {
   return (
-    <footer className="mt-10 w-full bg-white px-6 py-10 text-sm text-neutral-600 ring-1 ring-black/5">
+    <footer className="mt-10 w-full bg-white px-6 py-10 text-sm text-neutral-600 ring-1 ring-black/5 dark:bg-neutral-900 dark:text-neutral-300 dark:ring-white/10">
       <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-        <p className="text-base font-semibold text-neutral-700">
+        <p className="text-base font-semibold text-neutral-700 dark:text-neutral-100">
           Siga nas redes sociais:
         </p>
 
@@ -32,42 +32,46 @@ export default function Footer() {
           <TelegramIcon className="h-7 w-7" />
         </a>
 
-        <div className="mt-8 space-y-1 text-neutral-600">
+        <div className="mt-8 space-y-1 text-neutral-600 dark:text-neutral-300">
           <p>
-            <span className="font-semibold text-neutral-700">CNPJ:</span>{" "}
+            <span className="font-semibold text-neutral-700 dark:text-neutral-100">
+              CNPJ:
+            </span>{" "}
             53.050.581/0001-32
           </p>
           <p>
-            <span className="font-semibold text-neutral-700">E-mail:</span>{" "}
+            <span className="font-semibold text-neutral-700 dark:text-neutral-100">
+              E-mail:
+            </span>{" "}
             <a
               href="mailto:gabrielts2122@gmail.com"
-              className="hover:text-neutral-900 hover:underline"
+              className="hover:text-neutral-900 hover:underline dark:hover:text-white"
             >
               gabrielts2122@gmail.com
             </a>
           </p>
         </div>
 
-        <div className="mt-10 flex items-center gap-4 text-neutral-500">
+        <div className="mt-10 flex items-center gap-4 text-neutral-500 dark:text-neutral-400">
           <Link
             to="/termos-de-servico"
-            className="hover:text-neutral-900 hover:underline"
+            className="hover:text-neutral-900 hover:underline dark:hover:text-white"
           >
             Termos de Serviço
           </Link>
           <span aria-hidden="true">|</span>
           <Link
             to="/politica-de-privacidade"
-            className="hover:text-neutral-900 hover:underline"
+            className="hover:text-neutral-900 hover:underline dark:hover:text-white"
           >
             Política de Privacidade
           </Link>
         </div>
 
-        <p className="mt-8 text-neutral-600">
+        <p className="mt-8 text-neutral-600 dark:text-neutral-300">
           Como Associado da Amazon, recebo comissão por compras qualificadas.
         </p>
-        <p className="mt-2 text-neutral-500">
+        <p className="mt-2 text-neutral-500 dark:text-neutral-400">
           Amazon e o logotipo da Amazon são marcas registradas da Amazon.com,
           Inc. ou de suas afiliadas. Este site não é patrocinado, endossado ou
           administrado pela Amazon.

@@ -27,7 +27,7 @@ function ScrollToHash() {
 
 function Shell({ children }) {
   return (
-    <div className="min-h-dvh w-full bg-blue-50">
+    <div className="min-h-dvh w-full bg-blue-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
       <Header />
       {children}
       <Footer />
