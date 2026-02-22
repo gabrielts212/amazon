@@ -15,7 +15,7 @@ function TelegramIcon({ className }) {
 
 export default function Footer() {
   return (
-    <footer className="mt-10 w-full bg-white px-6 py-10 text-sm text-neutral-600 ring-1 ring-black/5 dark:bg-neutral-900 dark:text-neutral-300 dark:ring-white/10">
+    <footer className="mt-10 w-full bg-white px-4 py-10 text-sm text-neutral-600 ring-1 ring-black/5 dark:bg-neutral-900 dark:text-neutral-300 dark:ring-white/10 sm:px-6">
       <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
         <p className="text-base font-semibold text-neutral-700 dark:text-neutral-100">
           Siga nas redes sociais:
@@ -45,21 +45,23 @@ export default function Footer() {
             </span>{" "}
             <a
               href="mailto:gabrielts2122@gmail.com"
-              className="hover:text-neutral-900 hover:underline dark:hover:text-white"
+              className="break-all hover:text-neutral-900 hover:underline dark:hover:text-white"
             >
               gabrielts2122@gmail.com
             </a>
           </p>
         </div>
 
-        <div className="mt-10 flex items-center gap-4 text-neutral-500 dark:text-neutral-400">
+        <div className="mt-10 flex flex-col items-center gap-2 text-neutral-500 dark:text-neutral-400 sm:flex-row sm:gap-4">
           <Link
             to="/termos-de-servico"
             className="hover:text-neutral-900 hover:underline dark:hover:text-white"
           >
             Termos de Serviço
           </Link>
-          <span aria-hidden="true">|</span>
+          <span aria-hidden="true" className="hidden sm:inline">
+            |
+          </span>
           <Link
             to="/politica-de-privacidade"
             className="hover:text-neutral-900 hover:underline dark:hover:text-white"
